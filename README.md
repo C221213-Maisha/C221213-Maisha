@@ -27,7 +27,7 @@
 
 I start from a real problem and follow it into whatever field the solution needs. So far that has meant fake news on social media, air quality in Dhaka, seismic imaging of the subsurface, and graphs that keep changing while you learn from them.
 
-I am a CSE graduate of International Islamic University Chittagong (IIUC) with hands-on experience across the full research lifecycle: problem framing, experimental design, implementation, ablation studies and statistical validation. On the engineering side I build full-stack applications with Django, relational databases and clean interfaces.
+I am a Research Engineer (NLP) at AIMS Lab, IRIIC, United International University, and a CSE graduate of International Islamic University Chittagong (IIUC), with hands-on experience across the full research lifecycle: problem framing, experimental design, implementation, ablation studies and statistical validation. On the engineering side I build full-stack applications with Django, relational databases and clean interfaces.
 
 I also enjoy helping others do research well. I have mentored 15+ student teams from literature review to finished manuscript, taught 280+ students as a Teaching Assistant, and review papers before submission for structure and reporting quality. That last habit is what led me to build [PaperPreflight](https://github.com/C221213-Maisha/PaperPreflight).
 
@@ -50,8 +50,6 @@ I also enjoy helping others do research well. I have mentored 15+ student teams 
 <br><br>
 
 ## Featured projects
-
-Three projects, each with a short walkthrough video, a live version you can try, and the full code.
 
 ### PaperPreflight
 
@@ -186,10 +184,15 @@ Mentored 15+ student teams end to end, from literature review through methodolog
 
 ## Experience
 
-**AI Technical Lead (Project-Based), Contradox**<br>
-<sub>Oct 2025 to present</sub>
+**Research Engineer (Natural Language Processing), AIMS Lab, IRIIC, United International University**<br>
+<sub>Dec 2026 to present · Dhaka · promoted from Research Intern</sub>
 
-Lead a team building AI systems for real-world use, coordinating research, backend and frontend work, and owning decisions on system architecture and model integration.
+Work full-time on the lab's NLP research project with the Principal Investigator and the Director of the Advanced Intelligent Multidisciplinary Systems (AIMS) Lab. I check the accuracy and authenticity of the research data and literature behind the project, write research articles for high-impact journals, and take part in weekly project meetings.
+
+**Research Intern (Natural Language Processing), AIMS Lab, IRIIC, United International University**<br>
+<sub>Nov 2026 to Dec 2026 · Dhaka</sub>
+
+Worked full-time with the Principal Investigator and research team on NLP research: literature reviews, experiments, data analysis and technical documentation, with close attention to the accuracy of research data. Contributed to research meetings and helped prepare publications and technical reports. Promoted to Research Engineer after one month.
 
 **Teaching Assistant, International Islamic University Chittagong**<br>
 <sub>Feb 2025 to Aug 2026 · CSE and EEE departments · three consecutive terms</sub>

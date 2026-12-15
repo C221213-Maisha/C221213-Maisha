@@ -51,31 +51,62 @@ I also enjoy helping others do research well. I have mentored 15+ student teams 
 
 ## Featured projects
 
-<a href="https://github.com/C221213-Maisha/PaperPreflight">
+Three projects, each with a short walkthrough video, a live version you can try, and the full code.
+
+### PaperPreflight
+
+<a href="https://paperpreflight.netlify.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/paperpreflight-dark.svg">
     <img src="assets/paperpreflight-light.svg" width="100%" alt="PaperPreflight: a private, rule-based pre-submission checker for research papers, scanning a manuscript, flagging three lines and showing a readiness score of 71.">
   </picture>
 </a>
 
-**PaperPreflight** reads a LaTeX, Word or PDF manuscript the way a careful reviewer would on a first pass. It checks the numbers in the abstract against the tables, every figure, table and citation reference, an ML reporting checklist, and venue format rules (IEEE, ACM, NeurIPS, ICML, ACL, Springer LNCS, Elsevier). For AI and ML papers it can also compare reported results with saved notebook outputs. Every issue points to the exact line, and the paper never leaves the browser.
+A pre-submission checker that reads a LaTeX, Word or PDF manuscript the way a careful reviewer would on a first pass. It checks the numbers in the abstract against the tables, every figure, table and citation reference, an ML reporting checklist, and venue format rules (IEEE, ACM, NeurIPS, ICML, ACL, Springer LNCS, Elsevier). Every issue points to the exact line with a suggested fix, the paper gets a readiness score, and the manuscript never leaves the browser.
 
-<a href="https://paperpreflight.netlify.app/"><img src="https://img.shields.io/badge/Try%20it%20live-B7950B?style=for-the-badge&logo=netlify&logoColor=white" alt="Try it"></a>
-<a href="https://github.com/C221213-Maisha/PaperPreflight"><img src="https://img.shields.io/badge/Repository-2C3E50?style=for-the-badge&logo=github&logoColor=white" alt="Repository"></a>
+<sub><b>Built with</b> JavaScript · browser-based document parsing · rule engine · Netlify Functions</sub>
 
-<br>
+<a href="https://drive.google.com/file/d/10LbUWwlNy7EIjkz9s6dBaC0Kn9NyZzgR/view?usp=drive_link"><img src="https://img.shields.io/badge/Watch%20walkthrough-3D6A9E?style=for-the-badge&logo=googledrive&logoColor=white" alt="Watch the walkthrough video"></a>
+<a href="https://paperpreflight.netlify.app/"><img src="https://img.shields.io/badge/Try%20it%20live-B7950B?style=for-the-badge&logo=netlify&logoColor=white" alt="Try it live"></a>
+<a href="https://github.com/C221213-Maisha/PaperPreflight"><img src="https://img.shields.io/badge/Code-2C3E50?style=for-the-badge&logo=github&logoColor=white" alt="Code repository"></a>
 
-<a href="https://github.com/C221213-Maisha/StudyDesk">
+<br><br>
+
+### StudyDesk
+
+<a href="https://studydeskapp.pythonanywhere.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/studydesk-dark.svg">
-    <img src="assets/studydesk-light.svg" width="100%" alt="StudyDesk: a Django study management platform with a weekly class schedule, a study repository, AI-generated quizzes from PDFs, and goal tracking.">
+    <img src="assets/studydesk-light.svg" width="100%" alt="StudyDesk: a study planner with a weekly class schedule, study files, AI-generated quizzes from PDFs, and goal tracking.">
   </picture>
 </a>
 
-**StudyDesk** is a web-based study management tool that helps students manage their schedules, assignments and deadlines in one place. Students log their weekly class schedule, organize notes and files into Drive-style folders with drag-and-drop upload, and track goals against due dates. Any uploaded PDF with a text layer can be turned into a 5-question multiple-choice quiz, generated through the Gemini API from that PDF's content alone and scored instantly. It also includes secure sign-up and login and a quick reference on study techniques.
+A study planner that keeps a student's whole semester in one place. Students add their weekly classes and get an email reminder before each one, keep notes and slides in folders for each course, and track assignments and exams against due dates. Any lecture PDF can be turned into a five-question practice quiz with Google's Gemini AI, scored instantly with the right answers shown. Each student's files are private to them, and the site works in light and dark mode on any device.
 
-<a href="https://github.com/C221213-Maisha/StudyDesk"><img src="https://img.shields.io/badge/Repository-2C3E50?style=for-the-badge&logo=github&logoColor=white" alt="Repository"></a>
-<img src="https://img.shields.io/badge/Python%20%C2%B7%20Django%20%C2%B7%20SQLite%20%C2%B7%20Gemini%20API-2C3E50?style=for-the-badge" alt="Python, Django, SQLite, Gemini API">
+<sub><b>Built with</b> Python · Django · SQLite · Gemini API</sub>
+
+<a href="https://drive.google.com/file/d/1Xz10gj04U442-T9GT-RJP-cRCAcLZeE5/view?usp=drive_link"><img src="https://img.shields.io/badge/Watch%20walkthrough-3D6A9E?style=for-the-badge&logo=googledrive&logoColor=white" alt="Watch the walkthrough video"></a>
+<a href="https://studydeskapp.pythonanywhere.com/"><img src="https://img.shields.io/badge/Try%20it%20live-B7950B?style=for-the-badge&logo=pythonanywhere&logoColor=white" alt="Try it live"></a>
+<a href="https://github.com/C221213-Maisha/StudyDesk"><img src="https://img.shields.io/badge/Code-2C3E50?style=for-the-badge&logo=github&logoColor=white" alt="Code repository"></a>
+
+<br><br>
+
+### Urban Gardening Assistant
+
+<a href="https://urbangardeningassistant.pythonanywhere.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/gardening-dark.svg">
+    <img src="assets/gardening-light.svg" width="100%" alt="Urban Gardening Assistant: a crop planner for small spaces. A 30 square metre roof fills with lemon, spinach and radish, for 125 kg of food, 78 days of healthy eating and 130 of a 150 dollar budget.">
+  </picture>
+</a>
+
+A free web app that helps families grow more food on balconies, rooftops and small yards. Its crop planner finds the mix of crops that gives the biggest harvest for a given space, budget and season, explains what is limiting the plan, and shows the harvest as days of healthy eating for the household. Tested on 1,000 example gardens, it always stayed within space and budget and gave about twice the harvest of a genetic-algorithm approach. It also includes a pest guide and companion planting advice.
+
+<sub><b>Built with</b> Python · Django · branch-and-bound optimization · SQLite</sub>
+
+<a href="https://drive.google.com/file/d/1NtXL69_REFCqMx07Qfn6P35TlnCcMBlq/view?usp=drive_link"><img src="https://img.shields.io/badge/Watch%20walkthrough-3D6A9E?style=for-the-badge&logo=googledrive&logoColor=white" alt="Watch the walkthrough video"></a>
+<a href="https://urbangardeningassistant.pythonanywhere.com/"><img src="https://img.shields.io/badge/Try%20it%20live-B7950B?style=for-the-badge&logo=pythonanywhere&logoColor=white" alt="Try it live"></a>
+<a href="https://github.com/C221213-Maisha/Urban-Gardening-Assistant_Version-2.0"><img src="https://img.shields.io/badge/Code-2C3E50?style=for-the-badge&logo=github&logoColor=white" alt="Code repository"></a>
 
 <br>
 
@@ -169,21 +200,6 @@ Taught 8 course sections (35+ students each, 280+ in total): Machine Learning an
 <sub>Aug 2024 to Dec 2024</sub>
 
 Ranked among the top 5 trainees in the cohort and delivered a Django capstone application covering the ORM, forms, authentication and basic REST API endpoints.
-
-<br>
-
-## Selected projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [PaperPreflight](https://github.com/C221213-Maisha/PaperPreflight) | Private, rule-based pre-submission checker for LaTeX, Word and PDF research papers, with line-level issues, venue presets and a readiness score | JavaScript, Netlify |
-| [StudyDesk](https://github.com/C221213-Maisha/StudyDesk) | Study management platform: class scheduling, material organization, progress tracking, and AI-generated quizzes via the Gemini API | Python, Django, SQLite |
-| [Urban-Gardening-Assistant](https://github.com/C221213-Maisha/Urban-Gardening-Assistant) | AI web application with three specialized gardening chatbots built on a RAG pipeline, plus a Genetic Algorithm, CSP and Simulated Annealing for crop scheduling and pest control | Python, Django, RAG |
-| [TSN-Simulation](https://github.com/C221213-Maisha/TSN-simulation) | Time-Sensitive Networking simulation in OMNeT++/INET, paired with a machine learning delay-prediction pipeline | C++, Python |
-| [Online-Assignment-Plagiarism-Checker](https://github.com/C221213-Maisha/Online-Assignment-Plagiarism-Checker) | Self-hosted, web-based plagiarism detection tool that compares text submissions locally | PHP, MySQL, C++ |
-| [Student-Course-Management-System](https://github.com/C221213-Maisha/Student-Course-Management-System) | Desktop application for student, course and score management with authentication, CRUD operations and SQL Server integration | C#, Windows Forms, SQL Server |
-| [Advanced-Task-Scheduler](https://github.com/C221213-Maisha/Advanced-Task-Scheduler) | CPU scheduling simulator implementing FCFS, SJF, Priority and Round Robin | Python, Django |
-| [Journey-Planner](https://github.com/C221213-Maisha/Journey-Planner) | Console route planner using Dijkstra's Algorithm and DFS over a graph-modeled map | C++ |
 
 <br>
 

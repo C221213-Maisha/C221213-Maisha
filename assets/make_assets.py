@@ -299,7 +299,7 @@ def studydesk(t):
     goal = [f'<text x="{bx}" y="{by-8}" class="ln">Goal: finish chapter notes</text>',
             f'<rect x="{bx}" y="{by}" width="{bw}" height="8" rx="4" fill="{T["line"]}"/>',
             f'<rect class="gb" x="{bx}" y="{by}" width="{bw}" height="8" rx="4" fill="{T["accent"]}"/>']
-    chips = ["Class schedule", "Study repository", "AI quizzes", "Goal tracking"]
+    chips = ["Class schedule", "Study files", "AI quizzes", "Goal tracking"]
     chip_svg, x = [], 40
     for c in chips:
         w = 16 + len(c) * 7.3
@@ -339,9 +339,72 @@ def studydesk(t):
 </svg>
 '''
 
+# ---------------------------------------------------------------- Urban Gardening Assistant card
+def garden(t):
+    T = THEMES[t]
+    W, H = 1000, 300
+    # a 30 m2 roof as a 6 x 5 grid, filled by the planner's real example plan
+    gx, gy, cs = 580, 52, 34
+    crops = [("Lemon", 15, T['accent']), ("Spinach", 9, T['primary']), ("Radish", 6, T['note'])]
+    order = [c for c, n, _ in crops for _ in range(n)]
+    col = {c: k for c, _, k in crops}
+    cells = []
+    for i in range(30):
+        x, y = gx + (i % 6) * cs, gy + (i // 6) * cs
+        cells.append(f'<rect x="{x+2}" y="{y+2}" width="{cs-4}" height="{cs-4}" rx="5" fill="none" stroke="{T["line"]}"/>'
+                     f'<rect class="cell" style="animation-delay:{0.6 + i*0.06:.2f}s" x="{x+2}" y="{y+2}" width="{cs-4}" height="{cs-4}" rx="5" fill="{col[order[i]]}" fill-opacity=".85"/>')
+    legend, lx = [], gx
+    for c, n, k in crops:
+        legend.append(f'<rect x="{lx}" y="{gy+5*cs+16}" width="10" height="10" rx="2" fill="{k}"/>'
+                      f'<text x="{lx+16}" y="{gy+5*cs+25}" class="ln">{c} {n} m²</text>')
+        lx += 16 + len(f"{c} {n} m2") * 6.1 + 12
+    stats = [("125 kg", "expected harvest"), ("78 days", "of healthy eating for 4"), ("$130", "of a $150 budget")]
+    st = []
+    for k, (big, small) in enumerate(stats):
+        y = 82 + k * 62
+        st.append(f'<g class="in" style="animation-delay:{2.6 + k*0.3:.1f}s"><text x="826" y="{y}" class="big">{esc(big)}</text>'
+                  f'<text x="826" y="{y+20}" class="ln">{esc(small)}</text></g>')
+    chips = ["Crop planner", "Pest guide", "Companion planting", "Mobile friendly"]
+    chip_svg, x = [], 40
+    for c in chips:
+        w = 16 + len(c) * 7.3
+        chip_svg.append(f'<rect x="{x}" y="214" width="{w:.0f}" height="28" rx="14" fill="{T["soft"]}" stroke="{T["border"]}"/>'
+                        f'<text x="{x + w/2:.0f}" y="232.5" text-anchor="middle" class="chip">{esc(c)}</text>')
+        x += w + 10
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Urban Gardening Assistant: a crop planner for small spaces. A 30 square metre roof fills with lemon, spinach and radish, for 125 kg of food, 78 days of healthy eating and 130 of a 150 dollar budget.">
+<style>
+  text{{font-family:{FONT}}}
+  .kick{{font:600 12px {MONO};letter-spacing:2px;fill:{T['accent']}}}
+  .ttl{{font-size:36px;font-weight:700;fill:{T['text']}}}
+  .d{{font-size:16px;fill:{T['muted']}}}
+  .chip{{font-size:12.5px;font-weight:600;fill:{T['text']}}}
+  .ln{{font:10px {MONO};fill:{T['muted']}}}
+  .big{{font-size:24px;font-weight:700;fill:{T['text']}}}
+  .in{{opacity:0;animation:in .8s cubic-bezier(.2,.7,.2,1) forwards}}
+  .cell{{opacity:0;transform-box:fill-box;transform-origin:center;animation:blk .4s cubic-bezier(.2,.7,.2,1) forwards}}
+  @keyframes in{{from{{opacity:0;transform:translateY(8px)}}to{{opacity:1;transform:none}}}}
+  @keyframes blk{{from{{opacity:0;transform:scale(.6)}}to{{opacity:1;transform:none}}}}
+  @media (prefers-reduced-motion:reduce){{*{{animation:none!important}}.in,.cell{{opacity:1}}}}
+</style>
+<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="16" fill="{T['card']}" stroke="{T['border']}"/>
+<g class="in" style="animation-delay:.1s"><text x="40" y="66" class="kick">FOOD AND SUSTAINABILITY</text></g>
+<g class="in" style="animation-delay:.3s"><text x="40" y="112" class="ttl">Urban Gardening Assistant</text></g>
+<g class="in" style="animation-delay:.5s">
+  <text x="40" y="150" class="d">Finds the crop mix that grows the most food on a balcony</text>
+  <text x="40" y="174" class="d">or rooftop, within your space, budget and season.</text>
+</g>
+<g class="in" style="animation-delay:.7s">{''.join(chip_svg)}</g>
+<text x="{gx}" y="{gy-12}" class="ln">Example: 30 m² roof, $150, winter</text>
+{''.join(cells)}
+{''.join(legend)}
+{''.join(st)}
+</svg>
+'''
+
 write("header.svg", header())
 for t in THEMES:
     write(f"fields-{t}.svg", fields(t))
     write(f"stats-{t}.svg", stats(t))
     write(f"paperpreflight-{t}.svg", preflight(t))
     write(f"studydesk-{t}.svg", studydesk(t))
+    write(f"gardening-{t}.svg", garden(t))

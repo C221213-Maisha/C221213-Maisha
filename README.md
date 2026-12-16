@@ -147,7 +147,6 @@ A free web app that helps families grow more food on balconies, rooftops and sma
   <img src="generated/milestones-light.svg" width="100%" alt="GitHub milestones">
 </picture>
 
-<sub>These cards are rebuilt every 6 hours by a GitHub Action in this repository.</sub>
 
 <br>
 
@@ -162,7 +161,16 @@ A free web app that helps families grow more food on balconies, rooftops and sma
 
 Both papers are Scopus-indexed. Multiple manuscripts are accepted and under review.
 
-### Presented work
+### Presented works
+
+Accepted and presented at international conferences. The proceedings are still to be published.
+
+| Paper | Venue | Role | Highlights |
+|---|---|---|---|
+| Contributor Disengagement Prediction Benchmark, NumFOCUS Open-Source Community | ICISET 2026 | Lead author | First reproducible benchmark for predicting contributor disengagement across a large multi-project dataset, with a leakage-aware, project-grouped evaluation. Best model reached an AUC of about 0.79 |
+| Quantifying Augmentation-Induced Data Leakage in Pre-Augmented Object Detection Datasets: A Controlled Study on FabricSpotDefect | ICISET 2026 | Contributing author | Introduced λ, the share of test images whose augmented copies leak into training. Across 21 YOLOv8n runs, random re-splitting inflated mAP@50 by 7.6 points (about 42%) |
+| BanglaBERT-Based Recurrent-Attention Hybrid Framework for Bengali Depression Detection in Social Media Text | ICISET 2026 | Mentor | Compared seven BanglaBERT variants on 21,910 posts. A GRU with multi-head attention reached 90.51% accuracy and weighted F1, backed by significance tests and SHAP explanations |
+| Road Surface Damage Classification | ICECE 2026 | Contributing author | Lightweight CNN reaching 93%+ accuracy at a fraction of the parameter cost of standard backbones |
 
 **OFA-Seis: Optimized Fusion Attention with Physics-Guided Multi-Task Learning for High-Resolution and Explainable Seismic Inversion**<br>
 <sub>Scholars' Convergence: Research & Innovation Summit 2026, CUSS, University of Chittagong. Sole author, manuscript in preparation.</sub>

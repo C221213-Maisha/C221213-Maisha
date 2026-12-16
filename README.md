@@ -184,10 +184,15 @@ Mentored 15+ student teams end to end, from literature review through methodolog
 
 ## Experience
 
-**Research Engineer (Natural Language Processing), AIMS Lab, IRIIC, United International University**<br>
+**Research Engineer, AIMS Lab, IRIIC, United International University**<br>
 <sub>Dec 2026 to present · Dhaka · promoted from Research Intern</sub>
 
-Work full-time on the lab's NLP research project with the Principal Investigator and the Director of the Advanced Intelligent Multidisciplinary Systems (AIMS) Lab. I check the accuracy and authenticity of the research data and literature behind the project, write research articles for high-impact journals, and take part in weekly project meetings.
+Work full-time on the lab's research projects with the Principal Investigator and the Director of the Advanced Intelligent Multidisciplinary Systems (AIMS) Lab, across the full research cycle:
+
+- Literature reviews, data analysis, and implementation of models and experiments
+- Writing research articles for high-impact journals, and checking the accuracy and authenticity of the data and literature behind each project
+- Presenting regular progress updates to the Lab Director and taking part in weekly project meetings
+- Preparing documentation for grant submissions
 
 **Research Intern (Natural Language Processing), AIMS Lab, IRIIC, United International University**<br>
 <sub>Nov 2026 to Dec 2026 · Dhaka</sub>

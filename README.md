@@ -5,8 +5,8 @@
 <img src="assets/header.svg" width="100%" alt="Mahfuza Maisha. Problem-driven AI researcher, research mentor and full-stack developer.">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=D4AC0D&center=true&vCenter=true&width=620&lines=Starting+from+the+problem%2C+not+the+method;NLP%2C+graph+learning+and+explainable+ML;Mentor+to+15%2B+student+research+teams;Building+PaperPreflight%2C+a+pre-submission+checker">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=2C3E50&center=true&vCenter=true&width=620&lines=Starting+from+the+problem%2C+not+the+method;NLP%2C+graph+learning+and+explainable+ML;Mentor+to+15%2B+student+research+teams;Building+PaperPreflight%2C+a+pre-submission+checker" alt="Starting from the problem, not the method. NLP, graph learning and explainable ML. Mentor to 15+ student research teams. Building PaperPreflight, a pre-submission checker.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=D4AC0D&center=true&vCenter=true&width=620&lines=Starting+from+the+problem%2C+not+the+method;NLP%2C+generative+AI%2C+graph+learning+and+explainable+ML;Mentor+to+15%2B+student+research+teams;Building+PaperPreflight%2C+a+pre-submission+checker">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=2C3E50&center=true&vCenter=true&width=620&lines=Starting+from+the+problem%2C+not+the+method;NLP%2C+generative+AI%2C+graph+learning+and+explainable+ML;Mentor+to+15%2B+student+research+teams;Building+PaperPreflight%2C+a+pre-submission+checker" alt="Starting from the problem, not the method. NLP, generative AI, graph learning and explainable ML. Mentor to 15+ student research teams. Building PaperPreflight, a pre-submission checker.">
 </picture>
 
 <br><br>
@@ -27,7 +27,7 @@
 
 I start from a real problem and follow it into whatever field the solution needs. So far that has meant fake news on social media, air quality in Dhaka, seismic imaging of the subsurface, and graphs that keep changing while you learn from them.
 
-I am a Research Engineer (NLP) at AIMS Lab, IRIIC, United International University, and a CSE graduate of International Islamic University Chittagong (IIUC), with hands-on experience across the full research lifecycle: problem framing, experimental design, implementation, ablation studies and statistical validation. On the engineering side I build full-stack applications with Django, relational databases and clean interfaces.
+I am a Research Engineer at AIMS Lab, IRIIC, United International University, currently working on a generative AI project, and a CSE graduate of International Islamic University Chittagong (IIUC), with hands-on experience across the full research lifecycle: problem framing, experimental design, implementation, ablation studies and statistical validation. On the engineering side I build full-stack applications with Django, relational databases and clean interfaces.
 
 I also enjoy helping others do research well. I have mentored 15+ student teams from literature review to finished manuscript, taught 280+ students as a Teaching Assistant, and review papers before submission for structure and reporting quality. That last habit is what led me to build [PaperPreflight](https://github.com/C221213-Maisha/PaperPreflight).
 
@@ -187,7 +187,7 @@ Mentored 15+ student teams end to end, from literature review through methodolog
 **Research Engineer, AIMS Lab, IRIIC, United International University**<br>
 <sub>Dec 2026 to present · Dhaka · promoted from Research Intern</sub>
 
-Work full-time on the lab's research projects with the Principal Investigator and the Director of the Advanced Intelligent Multidisciplinary Systems (AIMS) Lab, across the full research cycle:
+Work full-time on the lab's research projects, currently in generative AI, with the Principal Investigator and the Director of the Advanced Intelligent Multidisciplinary Systems (AIMS) Lab, across the full research cycle:
 
 - Literature reviews, data analysis, and implementation of models and experiments
 - Writing research articles for high-impact journals, and checking the accuracy and authenticity of the data and literature behind each project
@@ -218,6 +218,7 @@ Ranked among the top 5 trainees in the cohort and delivered a Django capstone ap
 <td width="22%"><b>AI and ML</b></td>
 <td>
 <img src="https://img.shields.io/badge/NLP-2C3E50?style=flat-square" alt="NLP">
+<img src="https://img.shields.io/badge/Generative%20AI-2C3E50?style=flat-square" alt="Generative AI">
 <img src="https://img.shields.io/badge/LLMs-2C3E50?style=flat-square" alt="LLMs">
 <img src="https://img.shields.io/badge/Transformers-2C3E50?style=flat-square&logo=huggingface&logoColor=white" alt="Transformers">
 <img src="https://img.shields.io/badge/RAG-2C3E50?style=flat-square" alt="RAG">
@@ -291,8 +292,7 @@ Ranked among the top 5 trainees in the cohort and delivered a Django capstone ap
 | Certificate | Issuer | Period |
 |---|---|---|
 | Teaching Assistant Certificate | Dept. of EEE, IIUC | Feb 2026 to Jul 2026 |
-| Teaching Assistant Certificate | Dept. of CSE, IIUC | Aug 2025 to Jan 2026 |
-| Teaching Assistant Certificate | Dept. of CSE, IIUC | Feb 2025 to Jul 2025 |
+| Teaching Assistant Certificate | Dept. of CSE, IIUC | Feb 2025 to Jul 2026 |
 | Python (Django) Training | EDGE Project | 2024 |
 | C++ Programming and Problem Solving Bootcamp, Best Performer | Phitron | 2024 |
 | Front-End Development Bootcamp | Programming Hero | 2024 |
